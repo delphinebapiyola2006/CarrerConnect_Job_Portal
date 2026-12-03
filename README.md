@@ -25,8 +25,6 @@ Extract the ZIP. Open one terminal in the extracted `CareerConnect_Final` folder
 
 ```powershell
 npm install
-npm install --prefix backend
-npm install --prefix frontend
 ```
 
 Make sure MongoDB Community Server is running. Then open **Terminal 1**:
